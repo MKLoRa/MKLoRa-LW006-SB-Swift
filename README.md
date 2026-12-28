@@ -1,7 +1,6 @@
 # LW006-SB iOS SDK Guide (Swift)
 
 * This package only supports devices based on LW006-SB.
-* It is the Swift version of the Objective-C module `MKLoRaWAN-SB`.
 * Only the SDK layer is documented here. The package also contains a built-in UI layer, which is not required for SDK integration.
 
 ## Contents
